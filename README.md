@@ -9,3 +9,6 @@ basic cost optimization recommendations.
 - Basic optimization recommendations
 
 ## Project structure
+## Notes
+This project currently uses mock data to demonstrate cost analysis logic
+without requiring AWS credentials.
